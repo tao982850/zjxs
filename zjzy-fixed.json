@@ -169,6 +169,15 @@
       "filterable": 1,
       "timeout": 60
     },
+     {
+            "key": "push_agent",
+            "name": "UC盘",
+            "type": 3,
+            "api": "https://meow.668yun.top/api/s/qL9DBFJVAetJWLVTRCl5oLYzuInsydmL/网盘搜索.py",
+            "ext": {
+                "mode": "uc,quark,yd"
+            }
+        },
     {
       "key": "迅雷吧",
       "name": "🧲迅雷吧 • 磁力🧲",
