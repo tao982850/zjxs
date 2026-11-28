@@ -73,7 +73,17 @@
       "quickSearch": 1,
       "filterable": 0,
       "timeout": 60
-    },  
+    },    
+{
+  "key": "guangsu",
+  "name": "盘基地",
+  "type": 3,
+  "api": "./py/guangsu.py",
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 0,
+  "ext": {"site": ["https://guangsuys.top"], "perType": 5, "maxTypes": 6}
+},
     {
       "key": "花卷4K",
       "name": "🌸花卷 • 4K🌸",
