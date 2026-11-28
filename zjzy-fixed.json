@@ -74,6 +74,7 @@
       "filterable": 0,
       "timeout": 60
     }, 
+    
     {
         "key": "wogg",
         "name": "玩偶哥哥",
@@ -81,8 +82,12 @@
         "api": "./py/wogg.py",
         "searchable": 1,
         "quickSearch": 1,
-       "filterable": 1,
-        "ext": {"site": ["www.wogg.net", "woggpan.888484.xyz"]}
+        "filterable": 1,
+        "ext": {
+             "site": ["woggpan.888484.xyz"],
+             "cookie": "cf_clearance=你的值",
+             "ua": "取cookie时用的UA"
+          }
     },
     {
       "key": "花卷4K",
