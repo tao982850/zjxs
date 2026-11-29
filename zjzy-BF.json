@@ -718,24 +718,6 @@
       "filterable": 0
     },
     {
-      "key": "ALLLive",
-      "name": "ALLLive",
-      "type": 3,
-      "api": "csp_ALLLive",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "AiKan",
-      "name": "AiKan",
-      "type": 3,
-      "api": "csp_AiKan",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
       "key": "Amj4K",
       "name": "Amj4K",
       "type": 3,
@@ -745,62 +727,8 @@
       "filterable": 0
     },
     {
-      "key": "AmuBiliV2",
-      "name": "AmuBiliV2",
-      "type": 3,
-      "api": "csp_AmuBiliV2",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "App3Q",
-      "name": "App3Q",
-      "type": 3,
-      "api": "csp_App3Q",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "App99",
-      "name": "App99",
-      "type": 3,
-      "api": "csp_App99",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "AppDrama",
-      "name": "AppDrama",
-      "type": 3,
-      "api": "csp_AppDrama",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "AppFox",
-      "name": "AppFox",
-      "type": 3,
-      "api": "csp_AppFox",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "AppGet",
-      "name": "AppGet",
-      "type": 3,
-      "api": "csp_AppGet",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
       "key": "AppLY",
-      "name": "AppLY",
+      "name": "戏曲AppLY",
       "type": 3,
       "api": "csp_AppLY",
       "searchable": 1,
@@ -808,35 +736,8 @@
       "filterable": 0
     },
     {
-      "key": "AppQi",
-      "name": "AppQi",
-      "type": 3,
-      "api": "csp_AppQi",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "AppRJ",
-      "name": "AppRJ",
-      "type": 3,
-      "api": "csp_AppRJ",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "AppSy",
-      "name": "AppSy",
-      "type": 3,
-      "api": "csp_AppSy",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
       "key": "AppYQK",
-      "name": "AppYQK",
+      "name": "一起看AppYQK",
       "type": 3,
       "api": "csp_AppYQK",
       "searchable": 1,
@@ -844,35 +745,8 @@
       "filterable": 0
     },
     {
-      "key": "AppYs",
-      "name": "AppYs",
-      "type": 3,
-      "api": "csp_AppYs",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "AppYsV2",
-      "name": "AppYsV2",
-      "type": 3,
-      "api": "csp_AppYsV2",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "Baiku",
-      "name": "Baiku",
-      "type": 3,
-      "api": "csp_Baiku",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
       "key": "BeiLeHu",
-      "name": "BeiLeHu",
+      "name": "贝虎",
       "type": 3,
       "api": "csp_BeiLeHu",
       "searchable": 1,
@@ -880,26 +754,8 @@
       "filterable": 0
     },
     {
-      "key": "Bili",
-      "name": "Bili",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "Br1080",
-      "name": "Br1080",
-      "type": 3,
-      "api": "csp_Br1080",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
       "key": "Cz1080",
-      "name": "Cz1080",
+      "name": "厂长1080",
       "type": 3,
       "api": "csp_Cz1080",
       "searchable": 1,
@@ -907,80 +763,19 @@
       "filterable": 0
     },
     {
-      "key": "Czsapp",
-      "name": "Czsapp",
-      "type": 3,
-      "api": "csp_Czsapp",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
       "key": "Djuu",
-      "name": "Djuu",
+      "name": "Dj音乐",
       "type": 3,
       "api": "csp_Djuu",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
     },
-    {
-      "key": "Douyin",
-      "name": "Douyin",
-      "type": 3,
-      "api": "csp_Douyin",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "DouyinHome",
-      "name": "DouyinHome",
-      "type": 3,
-      "api": "csp_DouyinHome",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "DouyinLive",
-      "name": "DouyinLive",
-      "type": 3,
-      "api": "csp_DouyinLive",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "DouyinMe",
-      "name": "DouyinMe",
-      "type": 3,
-      "api": "csp_DouyinMe",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "DouyinMine",
-      "name": "DouyinMine",
-      "type": 3,
-      "api": "csp_DouyinMine",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "DouyinV2",
-      "name": "DouyinV2",
-      "type": 3,
-      "api": "csp_DouyinV2",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
+   
+   
     {
       "key": "Duboku",
-      "name": "Duboku",
+      "name": "独播库@",
       "type": 3,
       "api": "csp_Duboku",
       "searchable": 1,
@@ -989,34 +784,17 @@
     },
     {
       "key": "DuoDuo4K",
-      "name": "DuoDuo4K",
+      "name": "独播库4K",
       "type": 3,
       "api": "csp_DuoDuo4K",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
     },
-    {
-      "key": "Feiyu",
-      "name": "Feiyu",
-      "type": 3,
-      "api": "csp_Feiyu",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "FengYe",
-      "name": "FengYe",
-      "type": 3,
-      "api": "csp_FengYe",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
+   
     {
       "key": "FirstAid",
-      "name": "FirstAid",
+      "name": "常识",
       "type": 3,
       "api": "csp_FirstAid",
       "searchable": 1,
@@ -1025,25 +803,17 @@
     },
     {
       "key": "GuaziHz",
-      "name": "GuaziHz",
+      "name": "瓜子？",
       "type": 3,
       "api": "csp_GuaziHz",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
     },
-    {
-      "key": "GuiGui",
-      "name": "GuiGui",
-      "type": 3,
-      "api": "csp_GuiGui",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
+   
     {
       "key": "Gulu",
-      "name": "Gulu",
+      "name": "咕噜&",
       "type": 3,
       "api": "csp_Gulu",
       "searchable": 1,
@@ -1052,7 +822,7 @@
     },
     {
       "key": "Gz360",
-      "name": "Gz360",
+      "name": "瓜子360",
       "type": 3,
       "api": "csp_Gz360",
       "searchable": 1,
@@ -1061,7 +831,7 @@
     },
     {
       "key": "HeTun4K",
-      "name": "HeTun4K",
+      "name": "河豚4K",
       "type": 3,
       "api": "csp_HeTun4K",
       "searchable": 1,
@@ -1070,7 +840,7 @@
     },
     {
       "key": "HxAnime",
-      "name": "HxAnime",
+      "name": "动漫？",
       "type": 3,
       "api": "csp_HxAnime",
       "searchable": 1,
@@ -1079,7 +849,7 @@
     },
     {
       "key": "Hxq",
-      "name": "Hxq",
+      "name": "韩剧？",
       "type": 3,
       "api": "csp_Hxq",
       "searchable": 1,
@@ -1087,53 +857,8 @@
       "filterable": 0
     },
     {
-      "key": "Ikanbot",
-      "name": "Ikanbot",
-      "type": 3,
-      "api": "csp_Ikanbot",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "JianPian",
-      "name": "JianPian",
-      "type": 3,
-      "api": "csp_JianPian",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "Jike",
-      "name": "Jike",
-      "type": 3,
-      "api": "csp_Jike",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "Jpys",
-      "name": "Jpys",
-      "type": 3,
-      "api": "csp_Jpys",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "JuXiaFan4K",
-      "name": "JuXiaFan4K",
-      "type": 3,
-      "api": "csp_JuXiaFan4K",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
       "key": "KKPan",
-      "name": "KKPan",
+      "name": "KK盘",
       "type": 3,
       "api": "csp_KKPan",
       "searchable": 1,
@@ -1142,25 +867,17 @@
     },
     {
       "key": "Kanju28",
-      "name": "Kanju28",
+      "name": "看剧28",
       "type": 3,
       "api": "csp_Kanju28",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
     },
-    {
-      "key": "KuLe",
-      "name": "KuLe",
-      "type": 3,
-      "api": "csp_KuLe",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
+   
     {
       "key": "Kugou",
-      "name": "Kugou",
+      "name": "酷狗音乐",
       "type": 3,
       "api": "csp_Kugou",
       "searchable": 1,
@@ -1169,52 +886,17 @@
     },
     {
       "key": "Kuwo",
-      "name": "Kuwo",
+      "name": "酷我音乐",
       "type": 3,
       "api": "csp_Kuwo",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
     },
-    {
-      "key": "MacCms",
-      "name": "MacCms",
-      "type": 3,
-      "api": "csp_MacCms",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "MeijuMi",
-      "name": "MeijuMi",
-      "type": 3,
-      "api": "csp_MeijuMi",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "MovTimes",
-      "name": "MovTimes",
-      "type": 3,
-      "api": "csp_MovTimes",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "Mt1080",
-      "name": "Mt1080",
-      "type": 3,
-      "api": "csp_Mt1080",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
+
     {
       "key": "MxOne",
-      "name": "MxOne",
+      "name": "动漫集合",
       "type": 3,
       "api": "csp_MxOne",
       "searchable": 1,
@@ -1232,7 +914,7 @@
     },
     {
       "key": "NewGulu4K",
-      "name": "NewGulu4K",
+      "name": "新咕噜4K",
       "type": 3,
       "api": "csp_NewGulu4K",
       "searchable": 1,
@@ -1240,44 +922,8 @@
       "filterable": 0
     },
     {
-      "key": "Pan",
-      "name": "Pan",
-      "type": 3,
-      "api": "csp_Pan",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "PanWebShare",
-      "name": "PanWebShare",
-      "type": 3,
-      "api": "csp_PanWebShare",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "PanWebShareLL",
-      "name": "PanWebShareLL",
-      "type": 3,
-      "api": "csp_PanWebShareLL",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "PianDi4K",
-      "name": "PianDi4K",
-      "type": 3,
-      "api": "csp_PianDi4K",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
       "key": "QiShui",
-      "name": "QiShui",
+      "name": "汽水QiShui",
       "type": 3,
       "api": "csp_QiShui",
       "searchable": 1,
@@ -1289,33 +935,6 @@
       "name": "QingtingFM",
       "type": 3,
       "api": "csp_QingtingFM",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "QuPanSo",
-      "name": "QuPanSo",
-      "type": 3,
-      "api": "csp_QuPanSo",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "QuarkPan",
-      "name": "QuarkPan",
-      "type": 3,
-      "api": "csp_QuarkPan",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "RenRen",
-      "name": "RenRen",
-      "type": 3,
-      "api": "csp_RenRen",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
@@ -1339,26 +958,8 @@
       "filterable": 0
     },
     {
-      "key": "SaoHuo",
-      "name": "SaoHuo",
-      "type": 3,
-      "api": "csp_SaoHuo",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "SeedHub",
-      "name": "SeedHub",
-      "type": 3,
-      "api": "csp_SeedHub",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
       "key": "ShortHaokan",
-      "name": "ShortHaokan",
+      "name": "短剧ShortHaokan",
       "type": 3,
       "api": "csp_ShortHaokan",
       "searchable": 1,
@@ -1367,7 +968,7 @@
     },
     {
       "key": "ShortHema",
-      "name": "ShortHema",
+      "name": "河马短剧ShortHema",
       "type": 3,
       "api": "csp_ShortHema",
       "searchable": 1,
@@ -1376,7 +977,7 @@
     },
     {
       "key": "ShortQimao",
-      "name": "ShortQimao",
+      "name": "短剧ShortQimao",
       "type": 3,
       "api": "csp_ShortQimao",
       "searchable": 1,
@@ -1385,7 +986,7 @@
     },
     {
       "key": "ShortWeiguan",
-      "name": "ShortWeiguan",
+      "name": "短剧ShortWeiguan",
       "type": 3,
       "api": "csp_ShortWeiguan",
       "searchable": 1,
@@ -1394,7 +995,7 @@
     },
     {
       "key": "ShortXingya",
-      "name": "ShortXingya",
+      "name": "短剧ShortXingya",
       "type": 3,
       "api": "csp_ShortXingya",
       "searchable": 1,
@@ -1402,161 +1003,8 @@
       "filterable": 0
     },
     {
-      "key": "ShuangXing",
-      "name": "ShuangXing",
-      "type": 3,
-      "api": "csp_ShuangXing",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "Sou4K",
-      "name": "Sou4K",
-      "type": 3,
-      "api": "csp_Sou4K",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "Sports88",
-      "name": "Sports88",
-      "type": 3,
-      "api": "csp_Sports88",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "SportsFeiqiu",
-      "name": "SportsFeiqiu",
-      "type": 3,
-      "api": "csp_SportsFeiqiu",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "SportsGuazi",
-      "name": "SportsGuazi",
-      "type": 3,
-      "api": "csp_SportsGuazi",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "SportsKafei",
-      "name": "SportsKafei",
-      "type": 3,
-      "api": "csp_SportsKafei",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "TingBokan",
-      "name": "TingBokan",
-      "type": 3,
-      "api": "csp_TingBokan",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "TingJinxia",
-      "name": "TingJinxia",
-      "type": 3,
-      "api": "csp_TingJinxia",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "TingShijie",
-      "name": "TingShijie",
-      "type": 3,
-      "api": "csp_TingShijie",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "TongQu",
-      "name": "TongQu",
-      "type": 3,
-      "api": "csp_TongQu",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "TuXiaoBei",
-      "name": "TuXiaoBei",
-      "type": 3,
-      "api": "csp_TuXiaoBei",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "UCPan",
-      "name": "UCPan",
-      "type": 3,
-      "api": "csp_UCPan",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "Vdm5",
-      "name": "Vdm5",
-      "type": 3,
-      "api": "csp_Vdm5",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "Web1905",
-      "name": "Web1905",
-      "type": 3,
-      "api": "csp_Web1905",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "Wwys",
-      "name": "Wwys",
-      "type": 3,
-      "api": "csp_Wwys",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "XWMoggFix",
-      "name": "XWMoggFix",
-      "type": 3,
-      "api": "csp_XWMoggFix",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "XYQHiker",
-      "name": "XYQHiker",
-      "type": 3,
-      "api": "csp_XYQHiker",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
       "key": "XbJz",
-      "name": "XbJz",
+      "name": "XbJz4k",
       "type": 3,
       "api": "csp_XbJz",
       "searchable": 1,
@@ -1564,64 +1012,10 @@
       "filterable": 0
     },
     {
-      "key": "XiFanAcg",
-      "name": "XiFanAcg",
-      "type": 3,
-      "api": "csp_XiFanAcg",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "XiFanNext",
-      "name": "XiFanNext",
-      "type": 3,
-      "api": "csp_XiFanNext",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "XiaoBaiManDuan",
-      "name": "XiaoBaiManDuan",
-      "type": 3,
-      "api": "csp_XiaoBaiManDuan",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "XunleiPan",
-      "name": "XunleiPan",
-      "type": 3,
-      "api": "csp_XunleiPan",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "YGP",
-      "name": "YGP",
-      "type": 3,
-      "api": "csp_YGP",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
       "key": "YST",
-      "name": "YST",
+      "name": "养生堂YST",
       "type": 3,
       "api": "csp_YST",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "Yidong4K",
-      "name": "Yidong4K",
-      "type": 3,
-      "api": "csp_Yidong4K",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
@@ -1636,17 +1030,8 @@
       "filterable": 0
     },
     {
-      "key": "YunDuo",
-      "name": "YunDuo",
-      "type": 3,
-      "api": "csp_YunDuo",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
       "key": "ZhaoJu",
-      "name": "ZhaoJu",
+      "name": "找剧",
       "type": 3,
       "api": "csp_ZhaoJu",
       "searchable": 1,
