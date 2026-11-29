@@ -106,7 +106,7 @@
     },
     {
         "key": "muou4k_py",
-        "name": "🎎木偶 • 4K(备)🎎",
+        "name": "木偶 • 4K(备)",
         "type": 3,
         "api": "./py/木偶4k.py",
         "searchable": 1,
