@@ -234,6 +234,15 @@
         "filterable": 1
     },
     {
+       "key": "KanjuAIPy",
+       "name": "看剧AI(py)",
+       "type": 3,
+      "api": "./py/看剧AI.py",
+     "searchable": 1,
+     "quickSearch": 1,
+    "filterable": 0
+    },
+    {
       "key": "独播库",
       "name": "独播库",
       "type": 3,
