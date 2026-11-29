@@ -225,13 +225,13 @@
       "playerType": 2
     },
     {
-       "key": "可可影视",
-       "name": "可可影视",
-       "type": 3,
-       "api": "./可可影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-     "filterable": 1
+         "key": "可可影视",
+         "name": "可可影视",
+         "type": 3,
+         "api": "可可影视.py",
+         "searchable": 1,
+        "quickSearch": 1,
+        "filterable": 1
     },
     {
       "key": "独播库",
