@@ -105,6 +105,22 @@
       }
     },
     {
+        "key": "muou4k_py",
+        "name": "🎎木偶 • 4K(备)🎎",
+        "type": 3,
+        "api": "./py/木偶4k.py",
+        "searchable": 1,
+        "quickSearch": 1,
+        "filterable": 1,
+       "timeout": 60,
+      "ext": {
+        "muou_site": "https://www.muoua.top,https://333.333291.xyz,https://666.666291.xyz",
+        "quarkck": "/sdcard/TVBox/quark_cookie.txt",
+        "ucck": "/sdcard/TVBox/uc_cookie.txt",
+       "nocache": "1"
+       }
+    },
+    {
       "key": "虎斑4K",
       "name": "🐯虎斑 • 4K🐯",
       "type": 3,
