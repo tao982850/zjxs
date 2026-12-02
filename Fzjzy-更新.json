@@ -49,6 +49,16 @@
       "quickSearch": 1
     },
     {
+      "key": "FishPs",
+      "name": "📀小白盘•4K📀",
+      "type": 3,
+      "api": "csp_FishPs",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "timeout": 60
+    },
+    {
       "key": "盘搜",
       "name": "🧭盘搜 • 搜索🧭",
       "type": 3,
@@ -371,6 +381,17 @@
       "quickSearch": 1,
       "filterable": 1,
       "playerType": 2
+    },
+    {
+      "key": "csp_XYQHiker_短剧五五",
+      "name": "🍎红果•漫短🍎",
+      "type": 3,
+      "api": "csp_XYQHiker",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/%E7%9F%AD%E5%89%A7%E4%BA%94%E4%BA%94.json",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar"
     },
     {
       "key": "蓝光资源",
