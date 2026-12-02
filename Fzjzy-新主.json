@@ -1,5 +1,5 @@
 {
-"spider": "./jar/3spider-local-roll.jar;md5;d15e815476acbd2e5c72aea6f9e88744",
+  "spider": "./jar/3spider-local-roll.jar;md5;d15e815476acbd2e5c72aea6f9e88744",
   "logo": "",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
