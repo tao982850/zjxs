@@ -1095,6 +1095,11 @@
   ],
   "parses": [
     {
+            "name": "聚合解析",
+            "type": 1,
+            "url": "https://api.52xiaobai.cn/api/parse.php?token=2dfba849eb15881efe73d9fd4b70d080&url="
+     },
+    {
       "name": "小白VIP嗅探1",
       "type": 0,
       "url": "https://yemu.xyz/?url=",
