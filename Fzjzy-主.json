@@ -34,7 +34,7 @@
    "api": "csp_Guangsu",
    "searchable": 1,
    "filterable": 0,
-   "timeout": 30,
+   "timeout": 60,
    "quickSearch": 1
   },
   {
