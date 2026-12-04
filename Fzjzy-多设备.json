@@ -216,7 +216,8 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 0
+   "filterable": 0,
+    "timeout": 60
   },
   {
    "key": "广东荔枝电视台",
@@ -227,7 +228,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+    "timeout": 60
   },
   {
    "key": "HDRip",
@@ -238,7 +240,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+    "timeout": 60
   },
   {
    "key": "裤佬全家桶",
@@ -249,7 +252,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+    "timeout": 60
   },
   {
    "key": "裤佬全家桶修复版",
@@ -260,7 +264,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+    "timeout": 60
   },
   {
       "key": "多多4K",
@@ -279,7 +284,8 @@
    "api": "./py/可可影视.py",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+    "timeout": 60
   },
   {
    "key": "KanjuAIPy",
@@ -288,7 +294,8 @@
    "api": "./py/kanju.py",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 0
+   "filterable": 0,
+    "timeout": 60
   },
   {
    "key": "独播库",
@@ -299,7 +306,8 @@
     "type": "rect",
     "ratio": 0.75
    },
-   "changeable": 1
+   "changeable": 1,
+    "timeout": 60
   },
   {
    "key": "剧综",
@@ -310,7 +318,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+    "timeout": 60
   },
   {
    "key": "4K河豚",
@@ -321,7 +330,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+    "timeout": 60
   },
   {
    "key": "验证枫叶",
@@ -332,7 +342,8 @@
     "type": "rect",
     "ratio": 0.75
    },
-   "changeable": 1
+   "changeable": 1,
+    "timeout": 60
   },
   {
    "key": "茶杯狐",
@@ -343,7 +354,8 @@
     "type": "rect",
     "ratio": 0.75
    },
-   "changeable": 1
+   "changeable": 1,
+    "timeout": 60
   },
   {
    "key": "厂长最终版",
@@ -354,7 +366,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+    "timeout": 60
   },
   {
       "key": "csp_XYQHiker_短剧五五",
@@ -376,7 +389,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+    "timeout": 60
   },
   {
    "key": "红果短剧_apk修正版",
@@ -387,7 +401,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+    "timeout": 60
   },
   {
    "key": "蓝光资源",
@@ -398,7 +413,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+    "timeout": 60
   },
   {
    "key": "咕噜",
@@ -407,7 +423,8 @@
    "api": "./js/咕噜.js",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+    "timeout": 60
   },
   {
    "key": "咕噜4K",
@@ -416,7 +433,8 @@
    "api": "./py/咕噜4K.py",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+    "timeout": 60
   },
   {
    "key": "橘汁视频4K",
@@ -425,7 +443,8 @@
    "api": "./py/橘汁视频4K.py",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+    "timeout": 60
   },
   {
    "key": "橘汁TV",
@@ -434,7 +453,8 @@
    "api": "./py/橘汁TV.py",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+    "timeout": 60
   },
   {
    "key": "网飞-修复版",
@@ -443,7 +463,8 @@
    "api": "./py/网飞-修复版.py",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+    "timeout": 60
   },
   {
    "key": "mddcloud",
@@ -454,7 +475,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+    "timeout": 60
   },
   {
    "key": "bubu",
@@ -463,7 +485,8 @@
    "api": "./py/bubu.py",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+    "timeout": 60
   },
   {
    "key": "duoduo",
@@ -474,7 +497,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+    "timeout": 60
   },
   {
    "key": "多多",
@@ -483,7 +507,8 @@
    "api": "./py/多多.py",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+    "timeout": 60
   },
   {
    "key": "山秋",
@@ -495,7 +520,8 @@
    },
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 0
+   "filterable": 0,
+    "timeout": 60
   },
   {
    "key": "火云",
@@ -504,7 +530,8 @@
    "api": "./py/火云.py",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+    "timeout": 60
   },
   {
    "key": "荐片影视",
@@ -515,7 +542,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+    "timeout": 60
   },
   {
    "key": "歪比巴卜4K",
@@ -524,7 +552,8 @@
    "api": "./py/歪比巴卜4K.py",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+    "timeout": 60
   },
   {
    "key": "瓜子APP",
@@ -535,7 +564,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+    "timeout": 60
   },
   {
    "key": "瓜子",
@@ -546,7 +576,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+    "timeout": 60
   },
   {
    "key": "瓜子影视修复",
@@ -557,7 +588,8 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "playerType": 2
+   "playerType": 2,
+    "timeout": 60
   },
   {
    "key": "西瓜TV",
@@ -568,7 +600,8 @@
     "type": "rect",
     "ratio": 0.75
    },
-   "changeable": 1
+   "changeable": 1,
+    "timeout": 60
   },
   {
    "key": "剧迷",
@@ -578,14 +611,16 @@
    "searchable": 1,
    "changeable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+    "timeout": 60
   },
   {
    "key": "华数",
    "name": "华数｜还行",
    "type": 3,
    "api": "./api/19.py",
-   "changeable": 1
+   "changeable": 1,
+    "timeout": 60
   },
   {
    "key": "drpy_js_360影视",
@@ -804,7 +839,8 @@
    "api": "csp_4KZhinan",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+    "timeout": 60
   },
   {
    "key": "Amj4K",
@@ -813,7 +849,8 @@
    "api": "csp_Amj4K",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+    "timeout": 60
   },
   {
    "key": "AppLY",
@@ -822,7 +859,8 @@
    "api": "csp_AppLY",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+    "timeout": 60
   },
   {
    "key": "AppYQK",
@@ -831,7 +869,8 @@
    "api": "csp_AppYQK",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+    "timeout": 60
   },
   {
    "key": "BeiLeHu",
@@ -840,7 +879,8 @@
    "api": "csp_BeiLeHu",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+    "timeout": 60
   },
   {
    "key": "Cz1080",
@@ -849,7 +889,8 @@
    "api": "csp_Cz1080",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+    "timeout": 60
   },
   {
    "key": "Djuu",
@@ -858,7 +899,8 @@
    "api": "csp_Djuu",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+    "timeout": 60
   },
   {
    "key": "Duboku",
@@ -867,7 +909,8 @@
    "api": "csp_Duboku",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+    "timeout": 60
   },
   {
    "key": "DuoDuo4K",
@@ -876,43 +919,18 @@
    "api": "csp_DuoDuo4K",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+    "timeout": 60
   },
   {
    "key": "FirstAid",
-   "name": "常识",
+   "name": "常识.急救",
    "type": 3,
    "api": "csp_FirstAid",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
-  },
-  {
-   "key": "GuaziHz",
-   "name": "瓜子？",
-   "type": 3,
-   "api": "csp_GuaziHz",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0
-  },
-  {
-   "key": "Gulu",
-   "name": "咕噜&",
-   "type": 3,
-   "api": "csp_Gulu",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0
-  },
-  {
-   "key": "Gz360",
-   "name": "瓜子360",
-   "type": 3,
-   "api": "csp_Gz360",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+    "timeout": 60
   },
   {
    "key": "HeTun4K",
@@ -921,7 +939,8 @@
    "api": "csp_HeTun4K",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+   "timeout": 60
   },
   {
    "key": "HxAnime",
@@ -930,7 +949,8 @@
    "api": "csp_HxAnime",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+   "timeout": 60
   },
   {
    "key": "Hxq",
@@ -939,7 +959,8 @@
    "api": "csp_Hxq",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "KKPan",
@@ -948,7 +969,8 @@
    "api": "csp_KKPan",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "Kanju28",
@@ -957,7 +979,8 @@
    "api": "csp_Kanju28",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "Kugou",
@@ -966,7 +989,8 @@
    "api": "csp_Kugou",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "Kuwo",
@@ -975,7 +999,8 @@
    "api": "csp_Kuwo",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "MxOne",
@@ -984,7 +1009,8 @@
    "api": "csp_MxOne",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "New6v",
@@ -993,7 +1019,7 @@
    "api": "csp_New6v",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
   },
   {
    "key": "NewGulu4K",
@@ -1002,7 +1028,8 @@
    "api": "csp_NewGulu4K",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "QiShui",
@@ -1011,7 +1038,8 @@
    "api": "csp_QiShui",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "QingtingFM",
@@ -1020,7 +1048,8 @@
    "api": "csp_QingtingFM",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "S555_1080",
@@ -1029,7 +1058,8 @@
    "api": "csp_S555_1080",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "SP360",
@@ -1038,7 +1068,8 @@
    "api": "csp_SP360",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "ShortHaokan",
@@ -1047,7 +1078,8 @@
    "api": "csp_ShortHaokan",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "ShortHema",
@@ -1056,7 +1088,8 @@
    "api": "csp_ShortHema",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "ShortQimao",
@@ -1065,7 +1098,8 @@
    "api": "csp_ShortQimao",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "ShortWeiguan",
@@ -1074,7 +1108,8 @@
    "api": "csp_ShortWeiguan",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "ShortXingya",
@@ -1083,7 +1118,8 @@
    "api": "csp_ShortXingya",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "XbJz",
@@ -1092,7 +1128,8 @@
    "api": "csp_XbJz",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "YST",
@@ -1101,7 +1138,8 @@
    "api": "csp_YST",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "YingTan4K",
@@ -1110,7 +1148,8 @@
    "api": "csp_YingTan4K",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   },
   {
    "key": "ZhaoJu",
@@ -1119,7 +1158,8 @@
    "api": "csp_ZhaoJu",
    "searchable": 1,
    "quickSearch": 0,
-   "filterable": 0
+   "filterable": 0,
+     "timeout": 60
   }
  ],
  "lives": [
