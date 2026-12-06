@@ -313,6 +313,15 @@
    "playerType": 2
   },
   {
+    "key":"gaze",
+    "name":"注视影视",
+    "type":3,
+    "api":"./py/gazes.py",
+    "searchable":1,
+    "quickSearch":1,
+    "filterable":0
+   },
+  {
    "key": "4K河豚",
    "name": "4K河豚",
    "type": 3,
