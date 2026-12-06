@@ -19,6 +19,16 @@
    "searchable": 0
   },
   {
+      "key": "站点检测",
+      "name": "🩺站点 • 体检",
+      "type": 3,
+      "api": "./py/sitecheck.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "timeout": 60
+    },
+  {
    "key": "觅盘",
    "name": "🔍觅盘 • 搜索🔍",
    "type": 3,
