@@ -39,7 +39,7 @@
   },
   {
    "key": "盘基地",
-   "name": "🌐盘基地 • 搜索🌐",
+   "name": "盘基地 • 搜索",
    "type": 3,
    "api": "csp_Guangsu",
    "searchable": 1,
@@ -76,6 +76,17 @@
    "filterable": 0,
    "timeout": 60
   },
+  
+{
+    "key":"勾勾4K@",
+     "name":"勾勾 • 4K备",
+     "type":3,
+     "api":"./py/jjsou.py",
+     "searchable":1,
+     "quickSearch":1,
+     "filterable":1,
+      "timeout":40
+},
   {
    "key": "DT盘4K",
    "name": "💿DT盘•4K💿",
