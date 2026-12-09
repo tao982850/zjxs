@@ -75,7 +75,7 @@
       "api": "csp_JjSouFix",
       "searchable": 1,
       "quickSearch": 1,
-      "timeout": 35,
+      "timeout": 20,
       "filterable": 0
     },
     {
