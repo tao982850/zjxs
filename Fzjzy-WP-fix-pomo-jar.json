@@ -1,5 +1,5 @@
 {
-  "spider": "./jar/6spider-local-roll-raw-fix-pomo.jar;md5;9c10ed4273a3fa7b001dd1b02c72f81f",
+  "spider": "./jar/7spider-local-roll-raw-fix-pomo.jar;md5;dc89e701f90d7d4b0fcb24a5510f356d",
   "assets": "https://raw.githubusercontent.com/tao982850/zjxs/refs/heads/main/g/",
   "logo": "",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
@@ -119,15 +119,6 @@
       "filterable": 1,
       "timeout": 60
     },
-     {
-      "key": "csp_Wn4kProbe",
-      "name": "蜗牛探针",
-      "type": 3,
-      "api": "csp_Wn4kProbe",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0
-    },
     {
       "key": "csp_Wn4k",
       "name": "蜗牛4K",
@@ -136,7 +127,16 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
-    }, 
+    },
+    {
+      "key": "csp_Wn4kProbe",
+      "name": "蜗牛探针",
+      "type": 3,
+      "api": "csp_Wn4kProbe",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
     {
       "key": "移动",
       "name": "📱移动 • 4K📱",
