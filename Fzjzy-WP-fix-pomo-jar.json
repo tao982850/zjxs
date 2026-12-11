@@ -622,7 +622,7 @@
       "name": "🛣路漫漫 • 动漫🛣",
       "type": 3,
       "api": "https://raw.githubusercontent.com/tao982850/zjxs/refs/heads/main/js/drpy2.min.js",
-      "ext": "https://gitee.com/xiaobainiubi666/666/raw/master/xsa/js/路漫漫.js"
+      "ext": "./js/路漫漫.js"
     },
     {
       "key": "美剧迷",
@@ -803,41 +803,6 @@
       "type": 3,
       "api": "./api/19.py",
       "changeable": 1
-    },
-    {
-      "key": "drpy_js_360影视",
-      "name": "官源 | 360[js]",
-      "type": 3,
-      "api": "https://qist.swsixtwo.top/lib/drpy2.min.js",
-      "ext": "https://qist.swsixtwo.top/js/360%E5%BD%B1%E8%A7%86.js"
-    },
-    {
-      "key": "drpy_js_芒果",
-      "name": "官源 | 芒果[js]",
-      "type": 3,
-      "api": "https://qist.swsixtwo.top/lib/drpy2.min.js",
-      "ext": "https://qist.swsixtwo.top/js/%E7%99%BE%E5%BF%99%E6%97%A0%E6%9E%9C.js"
-    },
-    {
-      "key": "drpy_js_腾讯",
-      "name": "官源 | 腾讯",
-      "type": 3,
-      "api": "https://qist.swsixtwo.top/lib/drpy2.min.js",
-      "ext": "https://qist.swsixtwo.top/js/%E8%85%BE%E4%BA%91%E9%A9%BE%E9%9B%BE.js"
-    },
-    {
-      "key": "drpy_js_奇艺",
-      "name": "官源 | 爱奇艺",
-      "type": 3,
-      "api": "https://qist.swsixtwo.top/lib/drpy2.min.js",
-      "ext": "https://qist.swsixtwo.top/js/%E5%A5%87%E7%8F%8D%E5%BC%82%E5%85%BD.js"
-    },
-    {
-      "key": "drpy_js_优酷",
-      "name": "官源 | 优酷",
-      "type": 3,
-      "api": "https://qist.swsixtwo.top/lib/drpy2.min.js",
-      "ext": "https://qist.swsixtwo.top/js/%E4%BC%98%E9%85%B7.js"
     },
     {
       "key": "哔哩视频",
