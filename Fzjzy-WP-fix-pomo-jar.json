@@ -1,5 +1,5 @@
 {
-  "spider": "./jar/5spider-local-roll-raw-fix-pomo.jar;md5;76589f5ea939eddc5050068efe7b0631",
+  "spider": "./jar/5spider-local-roll-raw-fix-pomo.jar;md5;df8110a1133aab4e7340229c063c9848",
   "assets": "https://raw.githubusercontent.com/tao982850/zjxs/refs/heads/main/g/",
   "logo": "",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
@@ -119,7 +119,7 @@
       "filterable": 1,
       "timeout": 60
     },
-   {
+     {
       "key": "csp_Wn4k",
       "name": "蜗牛4K",
       "type": 3,
