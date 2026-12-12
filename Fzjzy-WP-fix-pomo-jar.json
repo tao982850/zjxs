@@ -332,6 +332,106 @@
       "timeout": 60
     },
     {
+         "key": "py_6v4k",
+         "name": "⚡闪电 • 4K⚡",
+         "type": 3,
+         "api": "./py/py_6v4k.py",
+         "searchable": 1,
+         "quickSearch": 1,
+         "filterable": 1,
+         "timeout": 45
+      },
+      {
+         "key": "py_久久短剧",
+         "name": "🎭久久 • 短剧🎭",
+         "type": 3,
+         "api": "./py/py_%E4%B9%85%E4%B9%85%E7%9F%AD%E5%89%A7.py",
+         "searchable": 1,
+         "quickSearch": 1,
+         "filterable": 1,
+         "timeout": 45
+      },
+      {
+         "key": "py_多多4k",
+         "name": "🎬多多 • 4K🎬",
+         "type": 3,
+         "api": "./py/py_%E5%A4%9A%E5%A4%9A4k.py",
+         "searchable": 1,
+         "quickSearch": 1,
+         "filterable": 1,
+         "timeout": 45
+      },
+      {
+         "key": "py_新短剧",
+         "name": "🎭新 • 短剧🎭",
+         "type": 3,
+         "api": "./py/py_%E6%96%B0%E7%9F%AD%E5%89%A7.py",
+         "searchable": 1,
+         "quickSearch": 1,
+         "filterable": 1,
+         "timeout": 45
+      },
+      {
+         "key": "py_木偶4k",
+         "name": "🎎木偶 • 4K(py版)🎎",
+         "type": 3,
+         "api": "./py/py_%E6%9C%A8%E5%81%B64k.py",
+         "searchable": 1,
+         "quickSearch": 1,
+         "filterable": 1,
+         "timeout": 45
+      },
+      {
+         "key": "py_玩偶4k",
+         "name": "🧸玩偶 • 4K🧸",
+         "type": 3,
+         "api": "./py/py_%E7%8E%A9%E5%81%B64k.py",
+         "searchable": 1,
+         "quickSearch": 1,
+         "filterable": 1,
+         "timeout": 45
+      },
+      {
+         "key": "py_珀末4k",
+         "name": "📽️珀末 • 4K📽️",
+         "type": 3,
+         "api": "./py/py_%E7%8F%80%E6%9C%AB4k.py",
+         "searchable": 1,
+         "quickSearch": 1,
+         "filterable": 1,
+         "timeout": 45
+      },
+      {
+         "key": "py_盘搜",
+         "name": "🧭盘搜 • py🧭",
+         "type": 3,
+         "api": "./py/py_%E7%9B%98%E6%90%9C.py",
+         "searchable": 1,
+         "quickSearch": 1,
+         "filterable": 0,
+         "timeout": 45
+      },
+      {
+         "key": "py_臻彩4k",
+         "name": "🌈臻彩 • 4K🌈",
+         "type": 3,
+         "api": "./py/py_%E8%87%BB%E5%BD%A94k.py",
+         "searchable": 1,
+         "quickSearch": 1,
+         "filterable": 1,
+         "timeout": 45
+      },
+      {
+         "key": "py_观影4k",
+         "name": "🎥观影 • 4K🎥",
+         "type": 3,
+         "api": "./py/py_%E8%A7%82%E5%BD%B14k.py",
+         "searchable": 1,
+         "quickSearch": 1,
+         "filterable": 1,
+         "timeout": 45
+      },
+    {
       "key": "童趣",
       "name": "🧸童趣 • 儿童🧸",
       "type": 3,
