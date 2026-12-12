@@ -352,16 +352,6 @@
          "timeout": 45
       },
       {
-         "key": "py_多多4k",
-         "name": "多多 • 4K🎬",
-         "type": 3,
-         "api": "./py/py_%E5%A4%9A%E5%A4%9A4k.py",
-         "searchable": 1,
-         "quickSearch": 1,
-         "filterable": 1,
-         "timeout": 45
-      },
-      {
          "key": "py_新短剧",
          "name": "🎭新 • 短剧🎭",
          "type": 3,
