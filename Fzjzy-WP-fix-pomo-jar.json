@@ -31,7 +31,7 @@
     },
     {
       "key": "觅盘",
-      "name": "🔍觅盘 • 搜索🔍",
+      "name": "🚗觅盘 • 搜索🚗",
       "type": 3,
       "api": "csp_MiPanFix",
       "searchable": 1,
@@ -41,7 +41,7 @@
     },
     {
       "key": "盘基地",
-      "name": "🌐盘基地 • 搜索🌐",
+      "name": "🚗盘基地 • 搜索🚗",
       "type": 3,
       "api": "csp_Guangsu",
       "searchable": 1,
@@ -51,7 +51,7 @@
     },
     {
       "key": "FishPs",
-      "name": "📀小白盘•4K📀",
+      "name": "🚗小白盘•4K🚗",
       "type": 3,
       "api": "csp_FishPs",
       "searchable": 1,
@@ -61,7 +61,7 @@
     },
     {
       "key": "盘搜",
-      "name": "🧭盘搜 • 搜索🧭",
+      "name": "🚕盘搜 • 搜索🚗",
       "type": 3,
       "api": "csp_PanSou",
       "searchable": 1,
@@ -71,7 +71,7 @@
     },
     {
       "key": "勾勾4K",
-      "name": "🧲勾勾 • 4K🧲",
+      "name": "🚗勾勾 • 4K🚗",
       "type": 3,
       "api": "csp_JjSouFix",
       "searchable": 1,
@@ -91,7 +91,7 @@
     },
     {
       "key": "DT盘4K",
-      "name": "💿DT盘•4K💿",
+      "name": "🚗盘•4K🚗",
       "type": 3,
       "api": "csp_DtPan4K",
       "searchable": 1,
@@ -101,7 +101,7 @@
     },
     {
       "key": "KK盘4K",
-      "name": "📀KK盘•4K📀",
+      "name": "🚗盘•4K🚗",
       "type": 3,
       "api": "csp_KkPan4K",
       "searchable": 1,
@@ -111,7 +111,7 @@
     },
     {
       "key": "盘电影4K",
-      "name": "🎬盘电影 • 4K🎬",
+      "name": "🚗盘电影 • 4K🚗",
       "type": 3,
       "api": "csp_PanDianYing4K",
       "searchable": 1,
@@ -141,7 +141,7 @@
     },
     {
       "key": "玩偶哥哥4K",
-      "name": "🧸玩偶哥哥 • 4K🧸",
+      "name": "🚗玩偶哥哥 • 4K🚗",
       "type": 3,
       "api": "csp_Wogg",
       "searchable": 0,
@@ -151,7 +151,7 @@
     },
     {
       "key": "花卷4K",
-      "name": "🌸花卷 • 4K🌸",
+      "name": "🚗花卷 • 4K🚗",
       "type": 3,
       "api": "csp_PanWebShareHJ",
       "searchable": 1,
@@ -168,7 +168,7 @@
     },
     {
       "key": "木偶4K",
-      "name": "🎎木偶 • 4K🎎",
+      "name": "🚗木偶 • 4K🚗",
       "type": 3,
       "api": "csp_MuOu4K",
       "searchable": 1,
@@ -182,24 +182,18 @@
       }
     },
     {
-      "key": "muou4k_py",
-      "name": "木偶 • 4K(备)",
+      "key": "KKPan",
+      "name": "🚗Kk盘🚗",
       "type": 3,
-      "api": "./py/木偶4k.py",
+      "api": "csp_KKPan",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 45,
-      "ext": {
-        "muou_site": "https://www.muoua.top,https://333.333291.xyz,https://666.666291.xyz",
-        "quarkck": "/sdcard/TVBox/quark_cookie.txt",
-        "ucck": "/sdcard/TVBox/uc_cookie.txt",
-        "nocache": "1"
-      }
+      "quickSearch": 0,
+      "filterable": 0,
+      "timeout": 15
     },
     {
       "key": "虎斑4K",
-      "name": "🐯虎斑 • 4K🐯",
+      "name": "🚗虎斑 • 4K🚗",
       "type": 3,
       "api": "csp_HuBan4K",
       "searchable": 1,
@@ -215,7 +209,7 @@
     },
     {
       "key": "傻样4K",
-      "name": "🙃傻样 • 4K🙃",
+      "name": "🚗傻样 • 4K🚗,
       "type": 3,
       "api": "csp_ShaYang4K",
       "searchable": 1,
@@ -256,7 +250,7 @@
     },
     {
       "key": "盘杜比4K",
-      "name": "🎬盘杜比 • 4K🎬",
+      "name": "🚗盘杜比 • 4K🚗",
       "type": 3,
       "api": "csp_SouPanYa",
       "searchable": 1,
@@ -269,7 +263,7 @@
     },
     {
       "key": "爱盘搜索",
-      "name": "💽爱盘 • 搜索",
+      "name": "🚗爱盘 • 搜索🚗",
       "type": 3,
       "api": "csp_AiPan",
       "searchable": 1,
@@ -277,18 +271,7 @@
       "filterable": 1,
       "timeout": 30
     },
-    {
-      "key": "迅雷吧",
-      "name": "🧲迅雷吧 • 磁力🧲",
-      "type": 3,
-      "api": "csp_Xunlei8",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 60,
-      "ext": "https://xunlei8.me"
-    },
-    {
+     {
       "key": "百度网盘",
       "name": "💾百度 • 网盘💾",
       "type": 3,
@@ -313,7 +296,7 @@
     },
     {
       "key": "酷乐",
-      "name": "🔥酷乐 • 搜索🔥",
+      "name": "🚗酷乐 • 搜索🚗",
       "type": 3,
       "api": "csp_KuLe",
       "searchable": 1,
@@ -322,8 +305,19 @@
       "timeout": 60
     },
     {
+      "key": "迅雷吧",
+      "name": "🧲迅雷吧 • 磁力🧲",
+      "type": 3,
+      "api": "csp_Xunlei8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 60,
+      "ext": "https://xunlei8.me"
+    },
+    {
       "key": "鬼鬼",
-      "name": "👻鬼鬼 • 搜索👻",
+      "name": "🚗鬼鬼 • 搜索🚗",
       "type": 3,
       "api": "csp_GuiGui",
       "searchable": 1,
@@ -331,9 +325,25 @@
       "filterable": 0,
       "timeout": 60
     },
+     {
+      "key": "muou4k_py",
+      "name": "✈️木偶 • 4K(备)✈️",
+      "type": 3,
+      "api": "./py/木偶4k.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 45,
+      "ext": {
+        "muou_site": "https://www.muoua.top,https://333.333291.xyz,https://666.666291.xyz",
+        "quarkck": "/sdcard/TVBox/quark_cookie.txt",
+        "ucck": "/sdcard/TVBox/uc_cookie.txt",
+        "nocache": "1"
+      }
+    },
     {
          "key": "py_6v4k",
-         "name": "⚡闪电 • 4K⚡",
+         "name": "✈️闪电 • 4K✈️",
          "type": 3,
          "api": "./py/py_6v4k.py",
          "searchable": 1,
@@ -343,7 +353,7 @@
       },
       {
          "key": "py_久久短剧",
-         "name": "🎭久久 • 短剧🎭",
+         "name": "✈️久久 • 短剧✈️",
          "type": 3,
          "api": "./py/py_%E4%B9%85%E4%B9%85%E7%9F%AD%E5%89%A7.py",
          "searchable": 1,
@@ -353,7 +363,7 @@
       },
       {
          "key": "py_新短剧",
-         "name": "🎭新 • 短剧🎭",
+         "name": "✈️新 • 短剧✈️",
          "type": 3,
          "api": "./py/py_%E6%96%B0%E7%9F%AD%E5%89%A7.py",
          "searchable": 1,
@@ -363,7 +373,7 @@
       },
       {
          "key": "py_木偶4k",
-         "name": "🎎木偶 • 4K(py版)🎎",
+         "name": "✈️木偶 • 4K(py版)✈️",
          "type": 3,
          "api": "./py/py_%E6%9C%A8%E5%81%B64k.py",
          "searchable": 1,
@@ -373,7 +383,7 @@
       },
       {
          "key": "py_玩偶4k",
-         "name": "🧸玩偶 • 4K🧸",
+         "name": "✈️玩偶 • 4K✈️",
          "type": 3,
          "api": "./py/py_%E7%8E%A9%E5%81%B64k.py",
          "searchable": 1,
@@ -383,7 +393,7 @@
       },
       {
          "key": "py_珀末4k",
-         "name": "📽️珀末 • 4K📽️",
+         "name": "✈️珀末 • 4K✈️",
          "type": 3,
          "api": "./py/py_%E7%8F%80%E6%9C%AB4k.py",
          "searchable": 1,
@@ -393,7 +403,7 @@
       },
       {
          "key": "py_臻彩4k",
-         "name": "🌈臻彩 • 4K🌈",
+         "name": "✈️臻彩 • 4K✈️",
          "type": 3,
          "api": "./py/py_%E8%87%BB%E5%BD%A94k.py",
          "searchable": 1,
@@ -403,7 +413,7 @@
       },
       {
          "key": "py_多多4k.py",
-         "name": "🎥多多•K4🎥",
+         "name": "✈️多多•✈️",
          "type": 3,
          "api": "./py/py_多多4k.py",
          "searchable": 1,
@@ -1362,16 +1372,6 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
-    },
-    {
-      "key": "KKPan",
-      "name": "KK盘",
-      "type": 3,
-      "api": "csp_KKPan",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "timeout": 15
     },
     {
       "key": "Kanju28",
