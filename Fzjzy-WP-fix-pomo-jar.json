@@ -91,7 +91,7 @@
     },
     {
       "key": "DT盘4K",
-      "name": "🚗盘•4K🚗",
+      "name": "🚗DT盘•4K🚗",
       "type": 3,
       "api": "csp_DtPan4K",
       "searchable": 1,
@@ -101,7 +101,7 @@
     },
     {
       "key": "KK盘4K",
-      "name": "🚗盘•4K🚗",
+      "name": "🚗KK盘•4K🚗",
       "type": 3,
       "api": "csp_KkPan4K",
       "searchable": 1,
