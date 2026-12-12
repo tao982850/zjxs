@@ -402,10 +402,10 @@
          "timeout": 45
       },
       {
-         "key": "py_观影4k",
-         "name": "🎥观影 • 4K🎥",
+         "key": "py_多多4k.py",
+         "name": "🎥多多•K4🎥",
          "type": 3,
-         "api": "./py/py_%E8%A7%82%E5%BD%B14k.py",
+         "api": "./py/py_多多4k.py",
          "searchable": 1,
          "quickSearch": 1,
          "filterable": 1,
