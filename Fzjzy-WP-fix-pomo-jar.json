@@ -411,16 +411,15 @@
          "filterable": 1,
          "timeout": 45
       },
-      {
-         "key": "py_多多4k.py",
-         "name": "✈️多多•✈️",
-         "type": 3,
-         "api": "./py/py_多多4k.py",
-         "searchable": 1,
-         "quickSearch": 1,
-         "filterable": 1,
-         "timeout": 45
-      },
+     {
+        "key": "tiuu",
+        "name": "✈️太悠悠网盘✈️",
+        "type": 3,
+        "api": "./py/tiuu.py",
+        "searchable": 1,
+        "quickSearch": 1,
+       "filterable": 1
+    },
     {
       "key": "童趣",
       "name": "🧸童趣 • 儿童🧸",
