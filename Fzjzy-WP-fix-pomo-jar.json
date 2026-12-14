@@ -421,6 +421,15 @@
        "filterable": 1
     },
     {
+       "key": "wmxz",
+       "name": "✈️无名小卒✈️",
+       "type": 3,
+       "api": "./py/wmxz.py",
+       "searchable": 1,
+       "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "童趣",
       "name": "🧸童趣 • 儿童🧸",
       "type": 3,
