@@ -272,6 +272,16 @@
       "timeout": 30
     },
      {
+        "key":"wmxz",
+        "name":"无名小卒网盘",
+        "type":3,
+        "api":"./py/wmxz_index.py",
+        "searchable":1,
+        "quickSearch":1,
+        "filterable":1,
+        "timeout":40
+     },
+     {
       "key": "百度网盘",
       "name": "💾百度 • 网盘💾",
       "type": 3,
@@ -419,15 +429,6 @@
         "searchable": 1,
         "quickSearch": 1,
        "filterable": 1
-    },
-    {
-       "key": "wmxz",
-       "name": "✈️无名小卒✈️",
-       "type": 3,
-       "api": "./py/wmxz.py",
-       "searchable": 1,
-       "quickSearch": 1,
-      "filterable": 1
     },
     {
       "key": "童趣",
