@@ -779,7 +779,7 @@
          "key": "瓜子影视修复",
          "name": "瓜子影视修复",
          "type": 3,
-         "api": "./py/瓜子影视-403修复版.py",
+         "api": "./py/guazi403.py",
          "searchable": 1,
          "changeable": 1,
          "quickSearch": 1,
