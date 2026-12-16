@@ -776,17 +776,6 @@
          "playerType": 2
       },
       {
-         "key": "瓜子影视修复",
-         "name": "瓜子影视修复",
-         "type": 3,
-         "api": "./py/guazi403.py",
-         "searchable": 1,
-         "changeable": 1,
-         "quickSearch": 1,
-         "filterable": 1,
-         "playerType": 2
-      },
-      {
          "key": "西瓜TV",
          "name": "西瓜TV",
          "type": 3,
