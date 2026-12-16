@@ -754,28 +754,6 @@
          "filterable": 1
       },
       {
-         "key": "瓜子APP",
-         "name": "瓜子py",
-         "type": 3,
-         "api": "./py/瓜子APP.py",
-         "searchable": 1,
-         "changeable": 1,
-         "quickSearch": 1,
-         "filterable": 1,
-         "playerType": 2
-      },
-      {
-         "key": "瓜子",
-         "name": "瓜子",
-         "type": 3,
-         "api": "./py/瓜子.py",
-         "searchable": 1,
-         "changeable": 1,
-         "quickSearch": 1,
-         "filterable": 1,
-         "playerType": 2
-      },
-      {
          "key": "西瓜TV",
          "name": "西瓜TV",
          "type": 3,
