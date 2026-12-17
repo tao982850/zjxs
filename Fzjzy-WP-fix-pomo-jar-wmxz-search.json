@@ -69,6 +69,7 @@
          "timeout": 30,
          "quickSearch": 1
       },
+      
       {
          "key": "勾勾4K",
          "name": "🧲勾勾 • 4K🧲",
@@ -77,7 +78,8 @@
          "searchable": 1,
          "quickSearch": 1,
          "timeout": 40,
-         "filterable": 0
+         "filterable": 0,
+         "ext": { "upstream": "https://api.panso.xyz/api/search" }
       },
       {
          "key": "盘基地",
