@@ -1,5 +1,5 @@
 {
- "spider": "./jar/spider-pomo-v15.jar;md5;589faee5852485418e057700a9a3c35f",
+ "spider": "./jar/spider-pomo-v15-Showpaw.jar;md5;589faee5852485418e057700a9a3c35f",
  "assets": "https://raw.githubusercontent.com/tao982850/zjxs/refs/heads/main/g/",
  "logo": "",
  "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
@@ -298,6 +298,16 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 30
+  },
+  {
+   "key": "showpaw",
+   "name": "🦅Showpaw • 海外盘搜🦅",
+   "type": 3,
+   "api": "csp_Showpaw",
+   "searchable": 1,
+   "quickSearch": 1,
+   "timeout": 60,
+   "filterable": 0
   },
   {
    "key": "muou4k_py",
